@@ -118,7 +118,6 @@ for cfg_path in "$CONFIG_DIR"/*; do
             fi
             [ -z "$EXCLUSIVE" ] && EXCLUSIVE="-"
             bytes=$(exclusive_bytes "$EXCLUSIVE")
-            printf "debug: SNAPSHOT_PATH='$SNAPSHOT_PATH', EXCLUSIVE='$EXCLUSIVE', bytes='$bytes'\n" >&2
         else
             EXCLUSIVE="-"
             bytes=0
